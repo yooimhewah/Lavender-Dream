@@ -1,0 +1,97 @@
+/**
+ * @name Lavender Dream
+ * @author ChatGPT
+ * @version 1.0.0
+ * @description Soft lavender and deep violet aesthetic for Endcord / Discord.
+ *
+ * Note:
+ * This is a lightweight CSS theme. Endcord Mobile supports custom/community
+ * themes, but Discord's internal class names can change between versions.
+ * If a selector does not match your build, that part of the styling may not
+ * appear. You can also use the palette below in Endcord's built-in Theme Studio.
+ */
+
+/* Lavender Dream palette */
+:root {
+  --ld-bg: #171321;
+  --ld-bg-soft: #201a30;
+  --ld-panel: #251e38;
+  --ld-panel-hover: #302544;
+  --ld-accent: #bda2ff;
+  --ld-accent-strong: #a987ff;
+  --ld-pink: #f0b8d7;
+  --ld-text: #eee7ff;
+  --ld-muted: #b6a9ca;
+  --ld-border: #403354;
+}
+
+/* App surfaces */
+.theme-dark,
+[class*="theme-dark"] {
+  --background-primary: var(--ld-bg);
+  --background-secondary: var(--ld-bg-soft);
+  --background-secondary-alt: var(--ld-panel);
+  --background-tertiary: #120f1b;
+  --background-floating: var(--ld-panel);
+  --background-modifier-hover: rgba(189, 162, 255, 0.10);
+  --background-modifier-selected: rgba(189, 162, 255, 0.17);
+  --background-modifier-accent: var(--ld-border);
+  --text-normal: var(--ld-text);
+  --text-muted: var(--ld-muted);
+  --header-primary: var(--ld-text);
+  --header-secondary: var(--ld-muted);
+  --brand-experiment: var(--ld-accent-strong);
+  --brand-experiment-560: var(--ld-accent-strong);
+  --button-filled-brand-background: var(--ld-accent-strong);
+  --button-filled-brand-background-hover: var(--ld-accent);
+  --text-link: var(--ld-accent);
+}
+
+/* Selection and scrollbars */
+::selection {
+  background: rgba(189, 162, 255, 0.35);
+  color: #fff;
+}
+
+* {
+  scrollbar-color: #675486 transparent;
+}
+
+/* Rounded, soft panels */
+[class*="chatContent"],
+[class*="members"],
+[class*="sidebar"],
+[class*="container"] {
+  border-color: var(--ld-border);
+}
+
+/* Message hover and selected states */
+[class*="message"]:hover {
+  background-color: rgba(189, 162, 255, 0.055);
+}
+
+/* Links and interactive accents */
+a,
+[class*="anchor"] {
+  color: var(--ld-accent);
+}
+
+button[class*="lookFilled"][class*="colorBrand"] {
+  background: linear-gradient(135deg, #a987ff, #d0a8f4);
+  color: #1b1428;
+  border: 0;
+  border-radius: 12px;
+}
+
+/* Inputs */
+input,
+textarea,
+[class*="input"] {
+  border-color: var(--ld-border);
+}
+
+/* Subtle lavender focus ring */
+:focus-visible {
+  outline: 2px solid var(--ld-accent);
+  outline-offset: 2px;
+}
